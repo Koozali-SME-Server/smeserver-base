@@ -26,6 +26,8 @@ use esmith::ConfigDB::unsaved;
 use esmith::console;
 use esmith::console::quitConsole;
 
+$ENV{PATH} = '/sbin/e-smith:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin';
+
 my $console = esmith::console->new();
 
 my $db = esmith::ConfigDB::unsaved->open;

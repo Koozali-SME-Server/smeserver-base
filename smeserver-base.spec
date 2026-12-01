@@ -4,7 +4,7 @@ Summary: smeserver server and gateway - base module
 %define name smeserver-base
 Name: %{name}
 %define version 11.0.0
-%define release 51
+%define release 52
 Version: %{version}
 Release: %{release}%{?dist}
 License: GPL2.0
@@ -183,6 +183,9 @@ fi
 
 
 %changelog
+* Tue Dec 01 2026 Jean-Philippe Pialasse <jpp@koozali.org> 11.0.0-52.sme
+- fix PATH in console [SME: 13872]
+
 * Thu Nov 19 2026 Jean-Philippe Pialasse <jpp@koozali.org> 11.0.0-51.sme
 - set DomainName for MAILTO [SME: 13839]
 
