@@ -4,7 +4,7 @@ Summary: smeserver server and gateway - base module
 %define name smeserver-base
 Name: %{name}
 %define version 11.0.0
-%define release 52
+%define release 53
 Version: %{version}
 Release: %{release}%{?dist}
 License: GPL2.0
@@ -75,7 +75,6 @@ Requires: pam_abl
 # isdn wan connection (ippp)
 Requires: isdn4k-utils
 %define dbfiles accounts configuration domains hosts networks
-AutoReqProv: no
 
 Provides: e-smith-base
 %description
@@ -183,6 +182,9 @@ fi
 
 
 %changelog
+* Thu Dec 03 2026 Jean-Philippe Pialasse <jpp@koozali.org> 11.0.0-53.sme
+- allow auto prov req [SME: 13879]
+
 * Tue Dec 01 2026 Jean-Philippe Pialasse <jpp@koozali.org> 11.0.0-52.sme
 - fix PATH in console [SME: 13872]
 
