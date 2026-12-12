@@ -1,0 +1,24 @@
+[Unit]
+Description=Early Debug Getty on %I during bootstrap-console
+DefaultDependencies=no
+After=systemd-vconsole-setup.service
+Conflicts=shutdown.target
+Before=shutdown.target
+ConditionPathExists=/dev/tty0
+
+[Service]
+ExecStart=-/sbin/agetty -o '-p -- \\u' --noclear %I $TERM
+Type=idle
+Restart=always
+RestartSec=0
+UtmpIdentifier=%I
+TTYPath=/dev/%I
+TTYReset=yes
+TTYVHangup=yes
+TTYVTDisallocate=yes
+KillMode=process
+IgnoreSIGPIPE=no
+SendSIGHUP=yes
+
+[Install]
+WantedBy=bootstrap-console.service

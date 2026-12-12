@@ -4,6 +4,7 @@ DefaultDependencies=no
 Conflicts=shutdown.target
 After=livesys.service
 After=systemd-vconsole-setup.service
+Wants=getty@tty2.service
 Before=getty@tty1.service
 Before=shutdown.target
 Before=network.target network-online.target  network-pre.target
@@ -12,7 +13,7 @@ Before=masq.service
 [Service]
 Environment=HOME=/root
 WorkingDirectory=/root
-ExecStartPre=-/bin/plymouth quit
+ExecStartPre=-/bin/plymouth quit --wait
 ExecStart=/sbin/e-smith/bootstrap-console
 Type=oneshot
 Restart=no

@@ -4,7 +4,7 @@ Summary: smeserver server and gateway - base module
 %define name smeserver-base
 Name: %{name}
 %define version 11.0.0
-%define release 53
+%define release 54
 Version: %{version}
 Release: %{release}%{?dist}
 License: GPL2.0
@@ -182,6 +182,9 @@ fi
 
 
 %changelog
+* Fri Dec 11 2026 Jean-Philippe Pialasse <jpp@koozali.org> 11.0.0-54.sme
+- add tty2 for debugging/emergency purpose in bootstrap [SME: 13905]
+
 * Thu Dec 03 2026 Jean-Philippe Pialasse <jpp@koozali.org> 11.0.0-53.sme
 - allow auto prov req [SME: 13879]
 
