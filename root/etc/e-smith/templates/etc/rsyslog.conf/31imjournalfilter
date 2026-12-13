@@ -1,0 +1,2 @@
+:msg, contains, "imjournal: journal files changed, reloading..." stop
+

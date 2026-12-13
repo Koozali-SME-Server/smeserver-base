@@ -4,7 +4,7 @@ Summary: smeserver server and gateway - base module
 %define name smeserver-base
 Name: %{name}
 %define version 11.0.0
-%define release 54
+%define release 55
 Version: %{version}
 Release: %{release}%{?dist}
 License: GPL2.0
@@ -182,6 +182,9 @@ fi
 
 
 %changelog
+* Sun Dec 13 2026 Jean-Philippe Pialasse <jpp@koozali.org> 11.0.0-55.sme
+- remove noise for journald rotation [SME: 13877]
+
 * Fri Dec 11 2026 Jean-Philippe Pialasse <jpp@koozali.org> 11.0.0-54.sme
 - add tty2 for debugging/emergency purpose in bootstrap [SME: 13905]
 
