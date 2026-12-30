@@ -73,6 +73,14 @@ event_link("update-ifcfg", "console-save", "05");
 event_link("update-ifcfg", "bootstrap-console-save", "05");
 
 # conf-other
+templates2events("/etc/sudoers",  qw(
+        console-save
+        bootstrap-console-save
+        post-install
+        post-upgrade
+        smeserver-base-update
+        ));
+
 
 templates2events("/etc/crontab",  qw(
 	console-save
