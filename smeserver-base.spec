@@ -4,7 +4,7 @@ Summary: smeserver server and gateway - base module
 %define name smeserver-base
 Name: %{name}
 %define version 11.0.0
-%define release 56
+%define release 57
 Version: %{version}
 Release: %{release}%{?dist}
 License: GPL2.0
@@ -182,6 +182,9 @@ fi
 
 
 %changelog
+* Fri Jan 01 2027 Jean-Philippe Pialasse <jpp@koozali.org> 11.0.0-57.sme
+- templates.metadata for /etc/sudoers [SME: 13938]
+
 * Tue Dec 29 2026 Jean-Philippe Pialasse <jpp@koozali.org> 11.0.0-56.sme
 - template fully /etc/sudoers [SME: 13938]
 
